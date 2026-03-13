@@ -1,0 +1,8 @@
+[package]
+name = "Simon"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+perpetual = "2.1.0"
+polars = "0.53.0"
